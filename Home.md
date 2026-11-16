@@ -2,7 +2,7 @@
 
 The app is a Windows 11 x64 preview. Basic control and selected capture and trigger workflows were exercised on one unloaded 66332A. See the test record for the adapter and firmware tested and the checks still open. [Implementation and bench evidence](https://github.com/c0gen/66332A-Studio/blob/main/docs/implementation-status.md)
 
-![The Studio Monitor in simulator mode, showing live voltage and current, their trends, and output controls](https://raw.githubusercontent.com/c0gen/66332A-Studio/edd97145d5d4167803895591c3be16c2bf4d51ca/docs/images/simulator-monitor.png)
+![The Studio Monitor in simulator mode, showing seven-segment voltage and current readouts, trends, and output controls](https://raw.githubusercontent.com/wiki/c0gen/66332A-Studio/images/simulator-monitor-dseg.png)
 
 ## Find your guide
 
